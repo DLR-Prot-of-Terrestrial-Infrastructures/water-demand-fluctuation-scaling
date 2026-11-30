@@ -1,5 +1,7 @@
 # Fluctuation of Urban Water Demand Follows Time-Variant Power Law Scaling
 
+[![DOI](https://zenodo.org/badge/github/1416624200.svg)](https://doi.org/10.5281/zenodo.24673771)
+
 <p align="center">
   <image src = "README_resources\GA_Fluctuation.png" width="800"/>
 </p>
